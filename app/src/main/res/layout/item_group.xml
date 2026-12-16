@@ -35,7 +35,7 @@
 
             <TextView
                 android:id="@+id/tvGroup"
-                style="@style/Todo.Heading"
+                style="@style/TodoHeading"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content" />
 

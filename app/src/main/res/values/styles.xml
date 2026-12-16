@@ -52,7 +52,7 @@
         <item name="rippleColor">@color/primary_container</item>
     </style>
 
-    <style name="Todo.Heading">
+    <style name="TodoHeading">
         <item name="android:fontFamily">serif</item>
         <item name="android:textColor">@color/primary</item>
         <item name="android:textSize">22sp</item>
