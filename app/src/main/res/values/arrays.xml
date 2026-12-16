@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="repeat_options">
+        <item>Tidak berulang</item>
+        <item>Setiap hari</item>
+        <item>Setiap minggu</item>
+    </string-array>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <color name="bg">#1F1A19</color>
+    <color name="card">#2D2523</color>
+    <color name="text">#EDE0DB</color>
+    <color name="text2">#B5A7A2</color>
+    <color name="primary">#E7BEAE</color>
+    <color name="on_primary">#3B2118</color>
+    <color name="primary_container">#4A3A35</color>
+    <color name="on_primary_container">#F7DDD2</color>
+    <color name="banner">#4A4733</color>
+    <color name="on_banner">#E8E3C8</color>
+    <color name="green">#8DBB90</color>
+    <color name="on_green">#12301A</color>
+    <color name="outline">#51443F</color>
+    <color name="danger">#FFB4AB</color>
+    <color name="scrim">#B3000000</color>
+    <color name="ic_bg">#F3E7DC</color>
+</resources>
